@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "To cite these research materials, use the following metadata."
+title: "Optimal families of mutually unbiased weighing matrices of order 17 and weight 9 — reproduction materials"
+type: software
+authors:
+  - family-names: Kawakami
+    given-names: Yuta
+    orcid: https://orcid.org/0009-0000-0460-968X
+version: 1.0.0
+repository-code: https://github.com/kami9811/unbiased-weighing-17-reproduction

@@ -1,0 +1,3 @@
+Copyright 2026 Yuta Kawakami. All rights reserved for the author’s original material.
+
+weighing17/table15.txt is transcribed from Araya et al., Designs, Codes and Cryptography 93 (2025), Table 15, doi:10.1007/s10623-025-01676-y, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The external Harada–Munemasa database and nauty software are obtained separately.

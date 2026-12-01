@@ -1,0 +1,3 @@
+extensions, rooted, residual branches, quadruples, completions: 6875 1763 41 5056 0
+marked 498 71
+unmarked 498 17

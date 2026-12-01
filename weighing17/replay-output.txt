@@ -1,0 +1,15 @@
+2026-12-01, arm64, Python 3.12.14, NumPy 2.5.5, Apple clang 21.0.0, six workers
+Matrix catalogue only; fresh scratch directory.
+Anchors 2360; maximal extensions 6875 ; rootless 5112 ; rooted 1763
+Rooted upper bounds (including anchor): {2: 45, 3: 159, 4: 1518, 5: 41}
+Table 15: five matrices of weight 9; all ten pair products pass. Catalogue matrix 33, rootless extension 1.
+Finished 5112 branches; wrote primary.txt
+Finished 5112 branches; wrote audit.txt
+Anchors with rootless extensions: 1857
+Rootless branches: 5112
+Branch maxima (include anchor): {3: 599, 4: 4323, 5: 190}
+Across anchored branches, clique counts at sizes 1 through 5: [16715942, 125811643, 1486117, 498, 0]
+Maximum size in all rootless branches: 5
+real 273.28
+user 599.08
+sys 1.90

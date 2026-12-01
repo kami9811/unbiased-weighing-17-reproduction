@@ -1,0 +1,4 @@
+Exact validation: 498 displayed families in all 190 census-positive branches.
+Combined ternary row space ranks: {8: 498}
+Distinct branch-aware families: 498 coordinate-fixed families: 498
+Independent replay: all 5,112 branch censuses and all 498 anchored family occurrences agree exactly.

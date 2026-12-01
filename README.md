@@ -1,5 +1,5 @@
 # Optimal families of mutually unbiased W(17,9)
-Yuta Kawakami. Version 1.0.0.
+Yuta Kawakami. Version 1.1.0.
 
 Five is the maximum. The five-matrix families form exactly 71 classes under signed coordinate and row permutations and family permutations. There are 17 classes when the standard basis is also unmarked.
 
@@ -20,3 +20,20 @@ Obtain the published individual-matrix catalogue. Its SHA-256 is checked on read
 The first command after the download regenerates the full rootless case census and compares it to weighing17/census.txt. The second uses that ledger to identify its 190 positive branches, regenerates all 498 five-frame occurrences there, and tests all 6,875 extensions directly for the rooted cases. Colored graph canonicalization compares complete keys. The final totals are in classification/expected.txt. Run both commands for the upper bound and classification. See weighing17/README.md for the optional independent ternary catalogue check.
 
 classification/rooted.py also contains a direct all-subsets completion routine for an independent comparison with the coloring-based C++ routine. It takes branch arrays (anchor W, signed weight-nine lines rows, and signed root) and emits all five-matrix families over each branch.
+
+## Independent replay without nauty (version 1.1.0)
+
+For the orbit check alone, the stored permutations and the 498 input families suffice:
+
+    python3 -B weighing17-orbits/check_certificate.py
+
+To verify that this list is complete from the published catalogue, run the following from the archive root. Use a new workspace for generated data and a catalogue file downloaded as above. The SHA-256 of that input is checked by the parser. This replay requires Python 3.10+, NumPy, and C++20. The native quartet generator independently enumerates all 5,112 rootless branches. The rooted search separately tests pair obstructions for the 464 individually completable candidates. The final comparison binds the independently regenerated occurrences to the exact input of the orbit checker.
+
+    work=$(mktemp -d)
+    python3 -B weighing17/ternary.py W-17-9.magma "$work/branches"
+    audit=weighing17-orbit-audit
+    sh "$audit/replay.sh" W-17-9.magma "$work/branches" "$audit/reference-census.txt.gz" "$audit/reference-positive-inputs.txt.gz" "$audit/reference-all-fives.txt.gz" "$work/audit"
+    python3 -c "import gzip; from pathlib import Path; a=Path('weighing17-orbit-audit/reference-all-fives.txt.gz'); b=Path('weighing17-orbits/families.txt.gz'); assert gzip.decompress(a.read_bytes()) == gzip.decompress(b.read_bytes())"
+    python3 -B weighing17-orbits/check_certificate.py
+
+The catalogue exhaustiveness is taken from Harada and Munemasa. nauty remains optional for regenerating fresh graph labelings.

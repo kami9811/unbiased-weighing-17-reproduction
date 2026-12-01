@@ -1,0 +1,25 @@
+100/2360 anchors: {'rootless': 143, 'rooted3': 21, 'rooted4': 77, 'rooted2': 20, 'rooted5': 4}
+200/2360 anchors: {'rootless': 295, 'rooted3': 59, 'rooted4': 178, 'rooted2': 22, 'rooted5': 9}
+300/2360 anchors: {'rootless': 426, 'rooted3': 78, 'rooted4': 237, 'rooted2': 24, 'rooted5': 18}
+400/2360 anchors: {'rootless': 610, 'rooted3': 78, 'rooted4': 323, 'rooted2': 25, 'rooted5': 18}
+500/2360 anchors: {'rootless': 743, 'rooted3': 92, 'rooted4': 436, 'rooted2': 30, 'rooted5': 18}
+600/2360 anchors: {'rootless': 888, 'rooted3': 94, 'rooted4': 521, 'rooted2': 31, 'rooted5': 23}
+700/2360 anchors: {'rootless': 1057, 'rooted3': 101, 'rooted4': 604, 'rooted2': 31, 'rooted5': 32}
+800/2360 anchors: {'rootless': 1198, 'rooted3': 104, 'rooted4': 685, 'rooted2': 31, 'rooted5': 36}
+900/2360 anchors: {'rootless': 1448, 'rooted3': 105, 'rooted4': 789, 'rooted2': 32, 'rooted5': 38}
+1000/2360 anchors: {'rootless': 1578, 'rooted3': 113, 'rooted4': 856, 'rooted2': 32, 'rooted5': 38}
+1100/2360 anchors: {'rootless': 1769, 'rooted3': 114, 'rooted4': 959, 'rooted2': 34, 'rooted5': 39}
+1200/2360 anchors: {'rootless': 1875, 'rooted3': 116, 'rooted4': 1038, 'rooted2': 34, 'rooted5': 39}
+1300/2360 anchors: {'rootless': 2030, 'rooted3': 118, 'rooted4': 1065, 'rooted2': 34, 'rooted5': 39}
+1400/2360 anchors: {'rootless': 2231, 'rooted3': 119, 'rooted4': 1086, 'rooted2': 34, 'rooted5': 39}
+1500/2360 anchors: {'rootless': 2499, 'rooted3': 120, 'rooted4': 1122, 'rooted2': 35, 'rooted5': 40}
+1600/2360 anchors: {'rootless': 2717, 'rooted3': 121, 'rooted4': 1149, 'rooted2': 36, 'rooted5': 40}
+1700/2360 anchors: {'rootless': 2857, 'rooted3': 122, 'rooted4': 1159, 'rooted2': 36, 'rooted5': 40}
+1800/2360 anchors: {'rootless': 3060, 'rooted3': 122, 'rooted4': 1191, 'rooted2': 36, 'rooted5': 40}
+1900/2360 anchors: {'rootless': 4106, 'rooted3': 154, 'rooted4': 1420, 'rooted2': 44, 'rooted5': 40}
+2000/2360 anchors: {'rootless': 4416, 'rooted3': 157, 'rooted4': 1465, 'rooted2': 44, 'rooted5': 40}
+2100/2360 anchors: {'rootless': 4626, 'rooted3': 158, 'rooted4': 1474, 'rooted2': 44, 'rooted5': 40}
+2200/2360 anchors: {'rootless': 4788, 'rooted3': 158, 'rooted4': 1490, 'rooted2': 44, 'rooted5': 40}
+2300/2360 anchors: {'rootless': 4985, 'rooted3': 159, 'rooted4': 1502, 'rooted2': 45, 'rooted5': 40}
+VERIFIED {'rootless': 5112, 'rooted3': 159, 'rooted4': 1518, 'rooted2': 45, 'rooted5': 41}
+Rooted source ordinal differences 0 root choices differing from first projective word 0

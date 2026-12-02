@@ -37,3 +37,17 @@ To verify that this list is complete from the published catalogue, run the follo
     python3 -B weighing17-orbits/check_certificate.py
 
 The catalogue exhaustiveness is taken from Harada and Munemasa. nauty remains optional for regenerating fresh graph labelings.
+
+## Lean proof of soundness of the orbit certificates
+
+`Weighing17.certificate_sound` proves that a permutation of the 204 oriented vectors preserving the integer Gram entries and the six basis blocks is realized by a single real orthogonal transformation. If the permutation fixes the coordinate block, the transformation preserves it as a set. The proof uses norm-one vectors, so the certificate entries from the norm-three rows are nine times their inner products. The [certificate checker](weighing17-orbits/check_certificate.py) verifies the concrete permutations and distinguishes the orbits among all 498 input families.
+
+The [Lean source](lean/GramEquivalence.lean) includes the statements and their axiom reports. With Elan installed, run these commands from the repository root. The project pins Lean 4.32.2 and the mathlib revision. The cache command downloads the compiled dependencies for the imports in this file.
+
+```sh
+cd lean
+sed -n 's/^import //p' GramEquivalence.lean | xargs lake exe cache get
+lake build
+lake env lean GramEquivalence.lean
+lake env leanchecker --verbose GramEquivalence
+```

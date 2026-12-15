@@ -1,0 +1,8 @@
+code=134 first=738 second=738
+nine=206064 tuples=379584 singles=5056 survivors=0
+distinct_subproblems=17260 empty_slots_histogram= 5056 28656 81424 129840 91472 43136 0 0 0 0
+completions=564240 max_list=160 incompatible=66560
+incompatible_pairs_histogram= 6:48 7:32 8:32 9:112 10:272 11:688 12:1024 13:832 14:720 15:384 16:496 17:128 18:112 19:128 20:16 21:32
+code=148 first=708
+nine=244224 tuples=0 singles=0 survivors=0
+distinct_subproblems=704 empty_slots_histogram= 0 0 244224 0 0 0 0 0 0 0

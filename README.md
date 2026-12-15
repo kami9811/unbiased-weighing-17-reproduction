@@ -1,5 +1,18 @@
-# Optimal families of mutually unbiased W(17,9)
-Yuta Kawakami. Version 1.1.0.
+# Mutually unbiased weighing matrices of weight nine in orders 17 and 18
+Yuta Kawakami. Verification materials, version 2.0.0.
+
+| Order | Maximum | Marked classes | Unmarked classes | First check |
+|---|---:|---:|---:|---|
+| 17 | 5 | 71 | 17 | `python3 -B weighing17-orbits/check_certificate.py` |
+| 18 | 8 | 1 | 1 | `python3 -B weighing18/generate8.py` |
+
+Marked equivalence distinguishes the coordinate basis. Unmarked equivalence allows it to be exchanged with any other basis. The first checks above test certificates. The full calculations also require external catalogues, whose completeness we take from the published classifications.
+
+For order 18 see the [construction, classification and independent checks](weighing18/README.md), including the separate test on the four matrices from Araya et al., Table 16. No Magma licence or mathematical optimization software is needed. The two orders can be reproduced independently.
+
+The order-17 portion is retained from the earlier [preprint](https://doi.org/10.5281/zenodo.24710244) and the subsequent Lean addition. The [original v1.1.0 package](https://github.com/kami9811/unbiased-weighing-17-reproduction/tree/v1.1.0) remains unchanged. Version 2.0.0 adds the order-18 results. The release manifest covers the distributed files except itself. Run `shasum -a 256 -c SHA256SUMS` at the root of a fresh archive.
+
+# Order 17
 
 Five is the maximum. The five-matrix families form exactly 71 classes under signed coordinate and row permutations and family permutations. There are 17 classes when the standard basis is also unmarked.
 

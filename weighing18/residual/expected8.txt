@@ -1,0 +1,17 @@
+code=134 first=738 second=738
+eight=3434400 tuples=25928336 singles=591264 survivors=0
+distinct_subproblems=19068
+completions=84313808 max_list=160 incompatible=6233008
+incompatible_pairs_histogram= 4:352 5:1600 6:8336 7:27344 8:61248 9:98272 10:102064 11:107440 12:80272 13:54656 14:28144 15:12320 16:5488 17:2640 18:720 19:352 20:16
+code=138 first=672 second=672
+eight=13824 tuples=6400 singles=0 survivors=0
+distinct_subproblems=413
+code=148 first=708
+eight=4262400 tuples=0 singles=0 survivors=0
+distinct_subproblems=704
+code=151 first=828 second=828
+eight=20736 tuples=414720 singles=0 survivors=0
+distinct_subproblems=13591
+code=156 first=656 second=656
+eight=12288 tuples=0 singles=0 survivors=0
+distinct_subproblems=0
